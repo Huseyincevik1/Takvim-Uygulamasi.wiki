@@ -1,0 +1,1 @@
+C# takvim uygulaması kullanıcı sisteme kayıt olup takvimden olay tanımlayabiliyor tanımladığı olayları silip güncelleme yetkisine sahip. kaç kün kala hatırlatılmak isterse sistem tarafından hatırlatılıyor.Kişi kendi bilgilerini istediği gibi güncelleyebiliyor
